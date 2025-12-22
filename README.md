@@ -1,16 +1,49 @@
-TO-DO-LIST PROJECT
+# To-Do List Application (Python)
 
-Project Description:
-This project is a Python implementation of a task list application. It allows users to add, view, update, and delete tasks, and stores all task data in a local csv file. Each task includes an automatically assigned task number, a description, a start date, an estimated end date, and a status (active or completed).
+## Description
+A console-based To-Do List application written in Python. The program allows users to add tasks with estimated end dates, mark tasks as completed, remove tasks, and view active or completed tasks. All tasks are stored persistently using a CSV file.
 
-Features:
-a. add 
-The add feature lets the user add a task to the list of tasks, including the estimated end date and automatically tagging it as an active task in the csv file. The program records the start date at the exact moment the task is created. The task will also automatically be assigned a task number which the user can later use to complete and remove their desired tasks. 
-b. complete 
-The complete feature lets the user mark a chosen task as completed. By entering the specific task number, the program updates the corresponding entry in the CSV file and changes its status from active to completed.
-c. remove 
-The remove feature allows users to permanently delete a task from the CSV file. After providing the task number, the program locates the corresponding entry and removes it entirely from the data.
-d. show
-The show feature displays the user's tasks in a clear, table-like format. Users can choose whether they want to view all active tasks or all completed tasks.
-e. exit
-The exit feature allows the user to close the program. Since the application operates in a loop, repeatedly prompting the user for commands, selecting exit cleanly ends the program whenever the user is ready to stop working with the task list.
+---
+
+## Features
+- Add tasks with start date and estimated end date
+- Automatically assigns task numbers
+- Mark tasks as completed
+- Remove tasks from the list
+- View active or completed tasks separately
+- Persistent storage using a CSV file
+- Input validation for user actions
+
+---
+
+## Tech Stack
+- **Language:** Python
+- **Libraries:** csv, datetime, os
+- **Concepts:** File handling, CSV data persistence, lists, dictionaries, functions, loops, conditional logic
+
+---
+
+## Project Structure
+- to-do-list.py – main program logic and user interaction
+- to-do-list.csv – stores task data (auto-created if not present)
+
+---
+
+## How to Run
+1. Run the program in Python 3:
+```bash
+python to-do-list.py
+```
+2. Follow the on-screen commands:
+- add – add a new task
+- complete – mark a task as completed
+- remove – remove a task
+- show – view active or completed tasks
+- exit – exit the program
+
+---
+
+## Notes
+- Tasks are saved in to-do-list.csv in the same directory as the script.
+- Task numbers are generated automatically and remain consistent.
+- Dates follow the MM/DD/YY format.
